@@ -1,3 +1,6 @@
+Assignment #1: The Basics of GitHub completed. 
+Student: Walter Fernando, student ID:40299727
+
 # :wave: The Basics of GitHub 
 
 ## 🤓 Course overview and learning outcomes 
