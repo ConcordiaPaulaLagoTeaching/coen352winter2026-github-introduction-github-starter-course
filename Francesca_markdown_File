@@ -1,0 +1,12 @@
+Hello! So what I have learned from this lesson are the following concepts:
+## Git and Github
+Git allows for people to work on coding projects at the same time, keep a solid record of all the changes made and easy sharing. On the other hand, GitHub is an online, easy-to-use interface implementing Git.
+
+## Vocabulary
+- A repo is simply the folder containing the coding files and the revision history. People can be invited to work in those too.
+- Cloning allows for storing a repo from the cloud locally, which can both be later synched using Git
+- Commiting allows you to save the changes you did locally while pushing puts those changes to the remote repository
+- Branching allows you to work on a team project by yourself while your teammates have their own branches on which they do their work, and in the end, all the changes can be clashed together safely, without hassle.
+- Forking is another way to clone someone's projects, and you can modify them freely without it affecting the original copy. It is popular when contributing to open source software projects.
+- Pull requests are cool when you want to ping anyone a notification on the changes you have made, and they can review it and discuss the rest with you.
+- Issues allow for people to communicate upcoming tasks, changes, plans, ideas into their work and is simply a communication tool
