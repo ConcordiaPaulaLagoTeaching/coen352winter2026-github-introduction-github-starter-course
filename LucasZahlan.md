@@ -1,0 +1,1 @@
+Lucas Zahlan 40274445 has finished the course. I am interested in power and control systems. I am working on the Formula SAE wiring harness and firmware. I thought the course handled the topics in an easily-digestable manner, I have no critiques. 
